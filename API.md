@@ -90,15 +90,20 @@ Query:
   "search": "$search_query",
   /*
     Optional.
-    Sorting type: descending or ascending
+    Default: "desc"
+    Sorting type (by date): descending or ascending
   */
   "sort": "desc" || "asc",
   /*
+    Optional.
+    Default: 0
     Offset used that can be used for pagination.
     start = current_page * news_per_page
   */
   "start" $start,
   /*
+    Optional.
+    Default: 10
     Amount of news posts to query.
   */
   "limit": $limit
