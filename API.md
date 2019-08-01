@@ -85,7 +85,7 @@ Query:
 {
   /*
     Optional.
-    It will returns only news that have matching titles or descriptions.
+    It will return only news that have matching titles or descriptions.
   */
   "search": "$search_query",
   /*
@@ -203,7 +203,7 @@ Query:
 {
   /*
     Optional.
-    It will returns only groups that have matching titles.
+    It will return only groups that have matching titles.
   */
   "search": "$search_query",
 }
