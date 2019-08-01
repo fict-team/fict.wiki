@@ -159,3 +159,60 @@ Payload:
 }
 ```
 Response: STATUS 200
+
+## Schedule
+
+**GET:** /schedule
+
+Query:
+```js
+{
+  "group": "$group",
+}
+```
+
+Response:
+
+```js
+{
+  "currentWeek": "$currentWeek",
+  "weeks": [
+    [
+      /*
+        Lessons are ordered by their time.
+        Missing lessons are nulls.
+        For example, if first lesson of the first week is missing, weeks[0][0] will be null.
+      */
+      {
+        "title": "$lesson_title",
+        "teacher": "$teacher",
+        "classroom": "$classroom"
+      }
+    ],
+    ...
+  ]
+}
+```
+
+***
+
+**GET:** /schedule/groups
+
+Query:
+```js
+{
+  /*
+    Optional.
+    It will returns only groups that have matching titles.
+  */
+  "search": "$search_query",
+}
+```
+
+Response:
+
+```js
+{
+  "groups": ["$group_1", "$group_2", ...]
+}
+```
