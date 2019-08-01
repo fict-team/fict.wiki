@@ -75,3 +75,82 @@ Payload:
 }
 ```
 Response: STATUS 200
+
+## News
+
+**GET:** /api/news
+
+Query:
+```js
+{
+  /*
+    Optional.
+    It will returns only news that have matching titles or descriptions.
+  */
+  "search": "$search_query",
+  /*
+    Optional.
+    Sorting type: descending or ascending
+  */
+  "sort": "desc" || "asc",
+  /*
+    Offset used that can be used for pagination.
+    start = current_page * news_per_page
+  */
+  "start" $start,
+  /*
+    Amount of news posts to query.
+  */
+  "limit": $limit
+}
+```
+
+Response:
+
+```js
+{
+  "news": [
+    {
+      "id": "$id",
+      "title": "$title",
+      "content": "$markdown_content",
+      "date": "$date",
+    },
+    ...
+  ]
+}
+```
+
+***
+
+**POST:** /news/create
+
+**Authorization is required**
+
+Payload:
+
+```js
+{
+  "title": "$title",
+  "content": "$markdown_content"
+}
+```
+Response: STATUS 200
+
+***
+
+**POST:** /news/delete
+
+**Authorization is required**
+
+Payload:
+
+```js
+{
+  /*
+    This is an ID that is provided by /api/news request.
+  */
+  "id": "$id"
+}
+```
+Response: STATUS 200
