@@ -97,7 +97,7 @@ Query:
   /*
     Optional.
     Default: 0
-    Offset used that can be used for pagination.
+    Offset that can be used for pagination.
     start = current_page * news_per_page
   */
   "start" $start,
