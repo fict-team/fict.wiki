@@ -36,7 +36,7 @@ Response:
 
 ***
 
-**POST:** /api/create
+**POST:** /api/polls/create
 
 **Authorization is required**
 
@@ -60,7 +60,7 @@ Response: STATUS 200
 
 ***
 
-**POST:** /api/delete
+**POST:** /api/polls/delete
 
 **Authorization is required**
 
@@ -128,7 +128,7 @@ Response:
 
 ***
 
-**POST:** /news/create
+**POST:** api/news/create
 
 **Authorization is required**
 
@@ -144,7 +144,7 @@ Response: STATUS 200
 
 ***
 
-**POST:** /news/delete
+**POST:** api/news/delete
 
 **Authorization is required**
 
@@ -162,7 +162,7 @@ Response: STATUS 200
 
 ## Schedule
 
-**GET:** /schedule
+**GET:** api/schedule
 
 Query:
 ```js
@@ -196,7 +196,7 @@ Response:
 
 ***
 
-**GET:** /schedule/groups
+**GET:** api/schedule/groups
 
 Query:
 ```js
