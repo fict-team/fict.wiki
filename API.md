@@ -4,6 +4,8 @@
 
 **Authorization is required**
 
+**Required permissions:** MANAGE_USERS
+
 Query:
 ```js
 {
@@ -42,6 +44,8 @@ Response:
 **POST:** /api/users/permissions
 
 **Authorization is required**
+
+**Required permissions:** MANAGE_USERS
 
 Payload:
 
@@ -96,6 +100,8 @@ Response:
 
 **Authorization is required**
 
+**Required permissions:** MANAGE_POLLS
+
 Payload:
 
 ```js
@@ -119,6 +125,8 @@ Response: STATUS 200
 **POST:** /api/polls/delete
 
 **Authorization is required**
+
+**Required permissions:** MANAGE_POLLS
 
 Payload:
 
@@ -188,6 +196,8 @@ Response:
 
 **Authorization is required**
 
+**Required permissions:** MANAGE_NEWS
+
 Payload:
 
 ```js
@@ -203,6 +213,8 @@ Response: STATUS 200
 **POST:** api/news/delete
 
 **Authorization is required**
+
+**Required permissions:** MANAGE_NEWS
 
 Payload:
 
