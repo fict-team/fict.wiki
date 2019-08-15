@@ -1,3 +1,59 @@
+## Users
+
+**GET:** /api/users
+
+**Authorization is required**
+
+Query:
+```js
+{
+  /*
+    Optional.
+    Filter by id.
+  */
+  "id": "$user_id",
+}
+```
+
+Response:
+
+```js
+{
+  "users": [
+    {
+      "id": $user_id,
+      "permissions": $permissions,
+      /*
+        All fields below this comment are optional.
+        Can be null or empty.
+      */
+      "elderGroup": "$elderGroup",
+      "name": "$name",
+      "username": "$username",
+      "description": "$description"
+    },
+    ...
+  ]
+}
+```
+
+***
+
+**POST:** /api/users/permissions
+
+**Authorization is required**
+
+Payload:
+
+```js
+{
+  "id": $user_id,
+  "permissions": $permissions
+}
+```
+
+Response: STATUS 200
+
 ## Polls
 
 **GET:** /api/polls
