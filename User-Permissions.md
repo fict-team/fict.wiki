@@ -1,5 +1,5 @@
 | Name | Flag | Description |
-| --- | --- | --- |
+| --- | :---: | --- |
 | NONE | 0x0 | Default |
 | MANAGE_USERS | 0x1 | Ability to view/edit users |
 | ELDER | 0x2 | Whether user is an elder |
